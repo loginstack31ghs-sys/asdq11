@@ -1,0 +1,46 @@
+# ===== 8. İstasyon ayarları =====
+
+# Kazanmak için üst üste kaç doğru karar gerekir
+required-stations: 8
+
+# Her koridorda anomali çıkma ihtimali (0.0 - 1.0)
+anomaly-chance: 0.5
+
+# Koridor başladıktan sonra tetikleyici bölgelerin kaç tick boyunca pasif kalacağı (20 tick = 1 sn)
+trigger-delay-ticks: 40
+
+# Varsayılan tetikleyici yarıçapı (setforward / setbackward'da belirtilmezse)
+trigger-radius: 1.5
+
+# Oyun başlamadan geri sayım (saniye)
+countdown-seconds: 3
+
+# Arena başına maksimum oyuncu (oyuncular birbirini görmez)
+max-players-per-arena: 8
+
+# Yöneticilere hangi anomalinin çıktığını mesaj olarak gösterir (test için)
+debug: false
+
+atmosphere:
+  darkness: true        # DARKNESS efekti
+  prevent-sprint: true  # Koşmayı engelle
+  prevent-jump: true    # Zıplamayı engelle
+  gamemode: ADVENTURE
+
+stalker:
+  vanish-distance: 6.0  # Oyuncu bu kadar yaklaşınca stalker kaybolur
+
+gravity-drop:
+  height: 3.0           # Damlaların düşme yüksekliği (blok)
+
+# TELEPORT_SIGN anomalisinde tabelalara yazılacak rastgele yazılar
+sign-texts:
+  - "ARKANA BAKMA"
+  - "BURADAN ÇIKIŞ YOK"
+  - "GÖZLENDİN"
+  - "GERİ DÖN"
+  - "SENİ GÖRÜYORUM"
+
+# Oyuncu kazanınca konsoldan çalışacak komutlar (%player% = oyuncu adı)
+win-commands: []
+#  - "give %player% diamond 1"

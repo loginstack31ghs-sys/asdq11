@@ -1,0 +1,20 @@
+name: Istasyon8
+version: '${project.version}'
+main: me.istasyon8.Istasyon8Plugin
+api-version: '1.21'
+description: 8. İstasyon - Exit 8 tarzı anomali tespit korku mini-oyunu
+authors: [Istasyon8]
+
+commands:
+  istasyon:
+    description: 8. İstasyon ana komutu
+    usage: /istasyon <alt-komut>
+    aliases: [ist8]
+
+permissions:
+  istasyon.admin:
+    description: Arena kurulum ve yönetim komutları
+    default: op
+  istasyon.play:
+    description: Oyuna katılma
+    default: true
